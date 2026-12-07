@@ -1,0 +1,10 @@
+#ADDITION
+a=3
+b=13
+sum=a+b
+print(sum)
+#SUBTRACTION
+C=16
+D=10
+DIFF=C-D
+print(DIFF)
