@@ -20,3 +20,19 @@ info["Name"]="PD"
 
 info["Surname"]="Dadhaniya"
 print(info)
+
+
+#NESTED DICTIONARY
+student = {
+    "name": "Rahul Kumar",
+    "subject":{
+        "phy": 97,
+        "chem":78,
+        "Bio":69
+                }
+
+}
+print(student)
+
+#specific dict inside dict want mark then
+print(student["subject"]["Bio"])
