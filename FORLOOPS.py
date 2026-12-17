@@ -14,5 +14,6 @@ for i, num in enumerate(num1):
     if num == x:
         print("Number found at index", i)
         break
+    i+=1
 else:
     print("Not Found")
