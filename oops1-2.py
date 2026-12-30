@@ -10,6 +10,8 @@ print(s1.name)
 s2 = student("Prem")
 print(s2.name)
 
+
+#2NDDD CODEE OF OOPS 
 class student:
     def __init__(self, name, marks):
         self.name = name
