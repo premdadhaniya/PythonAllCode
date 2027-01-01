@@ -44,4 +44,4 @@ class account:
 
 acc1= account(100000, 12345)
 acc1.debit(1000)
-acc1.credit(500)
+acc1.credit(500) 
